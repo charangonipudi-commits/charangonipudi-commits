@@ -1,4 +1,4 @@
-## Hi there 👋
+![Charan's profile card](./hud-5.svg)
 
 <!--
 **charangonipudi-commits/charangonipudi-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
